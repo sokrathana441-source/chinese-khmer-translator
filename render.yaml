@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: chinese-khmer-translator-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: MAX_UPLOAD_MB
+        value: "500"
+      - key: CORS_ORIGINS
+        value: "*"
